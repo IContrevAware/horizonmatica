@@ -74,8 +74,10 @@ load only `.hmod` packages, so the older `.hnmod` releases (up to 0.3.3) no long
 **Version:** most of the mod goes through the mod API, but the overlay (the game's renderer and full block models),
 the printer and easy place (clicking a chosen face, the game's placement prediction) and the data fixer need game
 internals (the `[[native.mixin]]` rows of `hmod/horizon-mod.toml`). So it is pinned to one Horizon build:
-`horizon` in `[native]`, currently **Nightly 2026-11-20 (`0a875da`)**. For another Nightly, run
-`cargo horizon-mod update --horizon <commit>` in `hmod/` and build again.
+`horizon` in `[native]`, currently **Nightly 2026-12-06 (`11cd443`)**. For another Nightly, run
+`cargo horizon-mod update --horizon <commit>` in `hmod/` and build again. Since December 2026 the SDKs are served from
+`dl.playhorizon.dev`, not from GitHub releases: if `cargo horizon-mod` can't find one, set
+`HORIZON_SDK_BASE=https://dl.playhorizon.dev`.
 
 ### Verifying downloads
 

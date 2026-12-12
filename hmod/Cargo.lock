@@ -36,14 +36,14 @@ dependencies = [
 
 [[package]]
 name = "horizonmatica"
-version = "0.5.4"
+version = "0.5.5"
 dependencies = [
  "horizonmatica-core",
 ]
 
 [[package]]
 name = "horizonmatica-core"
-version = "0.5.4"
+version = "0.5.5"
 dependencies = [
  "flate2",
 ]
