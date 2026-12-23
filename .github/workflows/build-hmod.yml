@@ -8,15 +8,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
       - name: Install cargo-horizon-mod
-        run: cargo install --locked --git https://github.com/horizon-rust/horizon --rev c666da0 cargo-horizon-mod
+        run: cargo install --locked --git https://github.com/horizon-rust/horizon --rev c666da0c cargo-horizon-mod
       - name: Update SDK pin & pack .hmod
         working-directory: hmod
         run: |
           export HORIZON_SDK_BASE="https://playhorizon.dev"
-          cargo horizon-mod update --horizon c666da0
+          cargo horizon-mod update --horizon c666da0c
           cargo horizon-mod build
       - name: Upload .hmod artifact
         uses: actions/upload-artifact@v4
         with:
-          name: horizonmatica-c666da0
+          name: horizonmatica-c666da0c
           path: hmod/target/horizon-mod/*.hmod
